@@ -7,8 +7,11 @@ A tool that makes diagonal walk graphics (4 extra directions) from RPG Maker MZ 
 It can also make characters taller, and make 8-direction walk sheets from 3D models (.glb / .vrm).<br>
 RPG Maker MV walk sheets use the same format, so they work too.
 
-## [Sample]<br>
-<img src="../DiagonalizerMZ/DiagonalizerMZ.gif" alt="Sample">
+## [Sample1]<br>
+<img src="../DiagonalizerMZ/DiagonalizerMZ_01.gif" alt="Sample1"><br>
+
+## [Sample2]<br>
+<img src="../DiagonalizerMZ/DiagonalizerMZ_02.gif" alt="Sample2" width="400">
 
 ## Download
 
@@ -91,8 +94,11 @@ RPGツクールMZの歩行グラから、斜め4方向の画像を作るツー�
 3Dモデル（.glb / .vrm）から8方向の歩行グラを作ることもできます。<br>
 RPGツクールMVの歩行グラも同じ形式なので使えます。
 
-## [サンプル]<br>
-<img src="../DiagonalizerMZ/DiagonalizerMZ.gif" alt="サンプル">
+## [サンプル1]<br>
+<img src="../DiagonalizerMZ/DiagonalizerMZ_01.gif" alt="サンプル1"><br>
+
+## [サンプル2]<br>
+<img src="../DiagonalizerMZ/DiagonalizerMZ_02.gif" alt="サンプル2" width="400">
 
 ## ダウンロード
 ダウンロードは [こちら](https://github.com/KopiLuwak668/Tools/releases/latest)
