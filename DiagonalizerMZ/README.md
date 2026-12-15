@@ -40,6 +40,8 @@ Windows only.
 2. Adjust the camera and pixel-art settings
 3. Put the two exported sheets (4 directions and diagonals) in `img/characters`
 
+To walk with the diagonal images in your game, you need a plugin that supports 8-direction movement.
+
 ## What works well
 
 - Works well: characters that stand upright (humans, beastfolk, fairies, slimes, front-facing winged monsters)
@@ -50,10 +52,6 @@ Windows only.
 No AI is used for the images. From walk sheets, diagonals are built by rearranging the pixels of your original art; nothing new is painted, and the same art and settings always give the same result. From 3D models, the model you load is rendered from 8 directions and turned into pixel art.
 
 The tool's own code was written with AI assistance.
-
-## Use with KP_DiagonalMoveMZ
-
-To walk with the diagonal images in your game, try [KP_DiagonalMoveMZ](https://github.com/KopiLuwak668/RPGMZ/blob/main/README/KP_DiagonalMoveMZ.md#en). It adds 8-direction movement and shows diagonal sprites. (The plugin is for RPG Maker MZ only.)
 
 ## Terms
 
@@ -125,6 +123,8 @@ Windows 用です。
 2. カメラの角度とドット化の設定を調整する
 3. 書き出した2枚（4方向と斜め）を `img/characters` に入れる
 
+ゲーム内で斜め画像を使って歩かせるには、8方向移動に対応したプラグインが別に必要です。
+
 ## 得意なキャラ・苦手なキャラ
 
 - 向いている：人型、獣人、妖精、スライム、正面向きで羽を広げたキャラなど、体が縦に立っているキャラ
@@ -135,10 +135,6 @@ Windows 用です。
 AIは使っていません。歩行グラからは、元の絵のピクセルを並べ替えて斜め向きを作っています。新しい色や絵を描き足すことはなく、同じ絵と設定なら何度やっても同じ結果になります。3Dモデルからは、読み込んだモデルを8方向から描いてドット絵にしています。
 
 ※ ツール自体のプログラムは、AIの支援を受けて書いています。
-
-## KP_DiagonalMoveMZ と合わせて使う
-
-作った斜め画像でゲーム内を歩かせるなら、[KP_DiagonalMoveMZ](https://github.com/KopiLuwak668/RPGMZ/blob/main/README/KP_DiagonalMoveMZ.md#ja) と合わせて使ってください。8方向移動と斜め向きの表示ができるプラグインです。（プラグインはRPGツクールMZ専用です）
 
 ## 規約
 
