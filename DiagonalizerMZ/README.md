@@ -64,6 +64,7 @@ The tool's own code was written with AI assistance.
 - Follow the terms of the art you load. Whether it may be edited, and whether edited versions may be shared, depends on each asset.
 ---
 [TOP](#tool-en)<br>
+[HOME](https://github.com/KopiLuwak668/RPGMZ#en)<br>
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////<br>
 
 [日本語](#tool-ja)
@@ -153,6 +154,7 @@ AIは使っていません。歩行グラからは、元の絵のピクセルを
 - 読み込む素材の規約は必ず守ってください。加工してよいか、加工したものを公開・配布してよいかは、素材ごとに違います。
 ---
 [TOP](#tool-ja)<br>
+[HOME](https://github.com/KopiLuwak668/RPGMZ#ja)<br>
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////<br>
 
 [English](#tool-en)
