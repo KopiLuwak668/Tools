@@ -1,4 +1,5 @@
-[日本語](#tool-ja)<a id="tool-en"></a><br>
+[日本語](#tool-ja)
+<a id="tool-en"></a><br>
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////<br>
 # DiagonalizerMZ (beta)
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////<br>
@@ -61,6 +62,9 @@ The tool's own code was written with AI assistance.
 - Please do not redistribute this tool. Download it from the Releases page here.
 - No need to tell me when you use it (but I'd be happy to hear about it).
 - Follow the terms of the art you load. Whether it may be edited, and whether edited versions may be shared, depends on each asset.
+---
+[TOP](#tool-en)<br>
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////<br>
 
 [日本語](#tool-ja)
 
@@ -147,5 +151,8 @@ AIは使っていません。歩行グラからは、元の絵のピクセルを
 - このツールの再配布は禁止です。ダウンロードはこのページの Releases からお願いします。
 - 使用報告は必要ありません（教えてもらえるとうれしいです）。
 - 読み込む素材の規約は必ず守ってください。加工してよいか、加工したものを公開・配布してよいかは、素材ごとに違います。
+---
+[TOP](#tool-ja)<br>
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////<br>
 
 [English](#tool-en)
